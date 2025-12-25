@@ -1,0 +1,45 @@
+/* Custom styles */
+.tag {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-blue-100 text-blue-800;
+}
+
+.profile-card {
+    @apply bg-white shadow rounded-lg p-6 transition-all hover:shadow-lg;
+}
+
+.profile-card h3 {
+    @apply text-lg font-semibold text-gray-900;
+}
+
+.profile-card p {
+    @apply text-gray-600 mt-1;
+}
+
+.profile-tags {
+    @apply flex flex-wrap gap-2 mt-3;
+}
+
+.loading {
+    @apply text-center py-4 text-gray-500;
+}
+
+/* Animation for tag generation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.tag {
+    animation: fadeIn 0.2s ease-out forwards;
+}
+
+/* Responsive design */
+@media (max-width: 640px) {
+    .container {
+        @apply px-2;
+    }
+    
+    #searchSection {
+        @apply px-4;
+    }
+}
